@@ -39,9 +39,7 @@ margin-top: 20px;
 <body>
 <header>
 <h1>Welcome to My Website</h1>
-<p>
-A simple website created as a beginner
-</p>
+
 </header>
 
 <section>
